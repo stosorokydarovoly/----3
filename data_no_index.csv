@@ -1,0 +1,6 @@
+id,name,age,salary,department,hiredate,is_active
+1,Alice,25,50000.0,IT,2020-01-15,True
+2,Bob,30,60000.0,HR,2019-03-10,True
+3,Charlie,35,75000.0,IT,2021-07-01,False
+4,Diana,28,52000.0,Finance,2018-11-20,True
+5,Eve,42,90000.0,HR,2015-05-05,True

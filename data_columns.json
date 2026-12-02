@@ -1,0 +1,33 @@
+{
+  "id":{
+    "0":1,
+    "1":2,
+    "2":3
+  },
+  "name":{
+    "0":"Alice",
+    "1":"Bob",
+    "2":"Charlie"
+  },
+  "department":{
+    "0":"IT",
+    "1":"HR",
+    "2":"IT"
+  },
+  "skills":{
+    "0":[
+      "Python",
+      "SQL",
+      "Pandas"
+    ],
+    "1":[
+      "Recruiting",
+      "Communication"
+    ],
+    "2":[
+      "Java",
+      "Spring",
+      "SQL"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "id":1,
+    "name":"Alice",
+    "department":"IT",
+    "skills":[
+      "Python",
+      "SQL",
+      "Pandas"
+    ]
+  },
+  {
+    "id":2,
+    "name":"Bob",
+    "department":"HR",
+    "skills":[
+      "Recruiting",
+      "Communication"
+    ]
+  },
+  {
+    "id":3,
+    "name":"Charlie",
+    "department":"IT",
+    "skills":[
+      "Java",
+      "Spring",
+      "SQL"
+    ]
+  }
+]
